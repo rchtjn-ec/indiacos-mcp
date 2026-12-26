@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.indiacos/mcp",
+  "title": "IndiaCos",
+  "description": "Indian company, LLP, GST, PAN, director, court-case and IP records.",
+  "version": "2.1.0",
+  "websiteUrl": "https://indiacos.com/api",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/indiacos-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://indiacos.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://indiacos.com/icon-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

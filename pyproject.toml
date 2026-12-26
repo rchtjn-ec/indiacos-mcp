@@ -1,0 +1,14 @@
+[project]
+name = "indiacos-mcp"
+version = "2.1.0"
+description = "Indian company, LLP, GST, PAN, director, court-case and IP records."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://indiacos.com/api"
+MCP = "https://indiacos.com/mcp"
+
+[project.scripts]
+indiacos-mcp = "indiacos_mcp:main"

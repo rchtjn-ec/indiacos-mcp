@@ -1,0 +1,16 @@
+{
+  "name": "@rchtjn-ec/indiacos-mcp",
+  "version": "2.1.0",
+  "description": "Indian company, LLP, GST, PAN, director, court-case and IP records.",
+  "type": "module",
+  "bin": {
+    "indiacos-mcp": "./bin.js"
+  },
+  "files": ["bin.js", "README.md", "server.json", ".mcp.json"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rchtjn-ec/indiacos-mcp.git"
+  },
+  "homepage": "https://indiacos.com/api"
+}

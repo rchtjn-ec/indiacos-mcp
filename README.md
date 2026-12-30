@@ -30,7 +30,7 @@ claude mcp add --transport http indiacos https://indiacos.com/mcp
 
 ## What it does
 
-MCP for Indian companies, LLPs, GST, PAN, directors, court cases, trade marks and patents. 32 tools, v2.1.0. Rs 0.40 a call.
+MCP for Indian companies, LLPs, GST, PAN, directors, court cases, trade marks and patents: 33.2 lakh companies, 93.1 lakh GST registrations. 32 tools, v2.1.0. Rs 0.40 a call.
 
 This repository is a listing and starter wrapper. The server itself runs at the URL above.
 
